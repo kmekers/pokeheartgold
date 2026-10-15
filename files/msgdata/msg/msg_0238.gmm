@@ -1615,15 +1615,15 @@
 	</row>
 	<row id="msg_0238_00403" index="403">
 		<attribute name="window_context_name">used</attribute>
-		<language name="English">a {COLOR 255}SHINX{COLOR 0}</language>
+		<language name="English">a {COLOR 255}KoenTheBA{COLOR 0}</language>
 	</row>
 	<row id="msg_0238_00404" index="404">
 		<attribute name="window_context_name">used</attribute>
-		<language name="English">a {COLOR 255}LUXIO{COLOR 0}</language>
+		<language name="English">a {COLOR 255}KoenLeadBA{COLOR 0}</language>
 	</row>
 	<row id="msg_0238_00405" index="405">
 		<attribute name="window_context_name">used</attribute>
-		<language name="English">a {COLOR 255}LUXRAY{COLOR 0}</language>
+		<language name="English">a {COLOR 255}Koen CIAO{COLOR 0}</language>
 	</row>
 	<row id="msg_0238_00406" index="406">
 		<attribute name="window_context_name">used</attribute>

@@ -6164,40 +6164,51 @@
       ]
     },
     {
-      "mon": "SPECIES_SHINX",
+      "mon": "SPECIES_KOEN_BA",
       "moves": [
-        "TUTOR_MUD_SLAP",
-        "TUTOR_FURY_CUTTER",
         "TUTOR_SNORE",
-        "TUTOR_SIGNAL_BEAM",
-        "TUTOR_MAGNET_RISE",
         "TUTOR_SWIFT",
-        "TUTOR_HEADBUTT"
+        "TUTOR_HEADBUTT",
+        "TUTOR_HELPING_HAND",
+        "TUTOR_ROLE_PLAY",
+        "TUTOR_TRICK",
+        "TUTOR_MAGIC_COAT",
+        "TUTOR_ZEN_HEADBUTT",
+        "TUTOR_UPROAR",
+        "TUTOR_LAST_RESORT"
       ]
     },
     {
-      "mon": "SPECIES_LUXIO",
+      "mon": "SPECIES_KOEN_LEAD_BA",
       "moves": [
-        "TUTOR_MUD_SLAP",
-        "TUTOR_FURY_CUTTER",
         "TUTOR_SNORE",
-        "TUTOR_SIGNAL_BEAM",
-        "TUTOR_MAGNET_RISE",
         "TUTOR_SWIFT",
-        "TUTOR_HEADBUTT"
+        "TUTOR_HEADBUTT",
+        "TUTOR_HELPING_HAND",
+        "TUTOR_ROLE_PLAY",
+        "TUTOR_TRICK",
+        "TUTOR_MAGIC_COAT",
+        "TUTOR_ZEN_HEADBUTT",
+        "TUTOR_UPROAR",
+        "TUTOR_LAST_RESORT"
       ]
     },
     {
-      "mon": "SPECIES_LUXRAY",
+      "mon": "SPECIES_KOEN_CIAO",
       "moves": [
-        "TUTOR_MUD_SLAP",
-        "TUTOR_FURY_CUTTER",
-        "TUTOR_SUPERPOWER",
         "TUTOR_SNORE",
-        "TUTOR_SIGNAL_BEAM",
-        "TUTOR_MAGNET_RISE",
         "TUTOR_SWIFT",
-        "TUTOR_HEADBUTT"
+        "TUTOR_HEADBUTT",
+        "TUTOR_HELPING_HAND",
+        "TUTOR_ROLE_PLAY",
+        "TUTOR_TRICK",
+        "TUTOR_MAGIC_COAT",
+        "TUTOR_ZEN_HEADBUTT",
+        "TUTOR_UPROAR",
+        "TUTOR_LAST_RESORT",
+        "TUTOR_MAGNET_RISE",
+        "TUTOR_SIGNAL_BEAM",
+        "TUTOR_THUNDER_PUNCH"
       ]
     },
     {

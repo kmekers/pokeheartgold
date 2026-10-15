@@ -160,15 +160,15 @@
                             }
                         ],
                         "morn": {
-                            "species": "SPECIES_SHINX",
+                            "species": "SPECIES_KOEN_BA",
                             "level": 43
                         },
                         "day": {
-                            "species": "SPECIES_SHINX",
+                            "species": "SPECIES_KOEN_BA",
                             "level": 43
                         },
                         "nite": {
-                            "species": "SPECIES_SHINX",
+                            "species": "SPECIES_KOEN_BA",
                             "level": 44
                         }
                     },
@@ -2280,15 +2280,15 @@
                             }
                         ],
                         "morn": {
-                            "species": "SPECIES_LUXIO",
+                            "species": "SPECIES_KOEN_LEAD_BA",
                             "level": 46
                         },
                         "day": {
-                            "species": "SPECIES_LUXIO",
+                            "species": "SPECIES_KOEN_LEAD_BA",
                             "level": 46
                         },
                         "nite": {
-                            "species": "SPECIES_LUXIO",
+                            "species": "SPECIES_KOEN_LEAD_BA",
                             "level": 45
                         }
                     },

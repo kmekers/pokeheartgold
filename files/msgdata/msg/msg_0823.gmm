@@ -1614,15 +1614,15 @@
 	</row>
 	<row id="msg_0823_00403" index="403">
 		<attribute name="window_context_name">used</attribute>
-		<language name="English">Flash Pokémon</language>
+		<language name="English">Analyst Pokémon</language>
 	</row>
 	<row id="msg_0823_00404" index="404">
 		<attribute name="window_context_name">used</attribute>
-		<language name="English">Spark Pokémon</language>
+		<language name="English">Roadmap Pokémon</language>
 	</row>
 	<row id="msg_0823_00405" index="405">
 		<attribute name="window_context_name">used</attribute>
-		<language name="English">Gleam Eyes Pokémon</language>
+		<language name="English">Chief AI Pokémon</language>
 	</row>
 	<row id="msg_0823_00406" index="406">
 		<attribute name="window_context_name">used</attribute>

@@ -218,9 +218,9 @@
                     {
                         "level": 3,
                         "species": {
-                            "morn": "SPECIES_PIDGEY",
-                            "day": "SPECIES_PIDGEY",
-                            "nite": "SPECIES_HOOTHOOT"
+                            "morn": "SPECIES_KOEN_BA",
+                            "day": "SPECIES_KOEN_BA",
+                            "nite": "SPECIES_KOEN_BA"
                         }
                     },
                     {
@@ -326,8 +326,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_PIDGEY"
         },
@@ -590,12 +590,9 @@
                     {
                         "level": 4,
                         "species": {
-                            "morn": {
-                                "HEARTGOLD": "SPECIES_CATERPIE",
-                                "SOULSILVER": "SPECIES_WEEDLE"
-                            },
-                            "day": "SPECIES_PIDGEY",
-                            "nite": "SPECIES_HOOTHOOT"
+                            "morn": "SPECIES_KOEN_BA",
+                            "day": "SPECIES_KOEN_BA",
+                            "nite": "SPECIES_KOEN_BA"
                         }
                     },
                     {
@@ -3820,8 +3817,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_HOPPIP"
         },
@@ -5476,8 +5473,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_CATERPIE",
@@ -5938,8 +5935,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_NIDORAN_M",
@@ -6136,8 +6133,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_PIDGEY",
@@ -7832,8 +7829,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_SNUBBULL"
         },
@@ -7997,8 +7994,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_RATTATA",
@@ -13253,8 +13250,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_GEODUDE"
         },
@@ -20072,8 +20069,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_TAUROS"
         },
@@ -21953,8 +21950,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_POOCHYENA"
         },
@@ -22166,8 +22163,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_CATERPIE",
@@ -22340,8 +22337,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_BALTOY",
@@ -22820,8 +22817,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_PIDGEY"
         },
@@ -23315,8 +23312,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_RATTATA",
@@ -23489,8 +23486,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_PIDGEOTTO",
@@ -24242,8 +24239,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_DROWZEE"
         },
@@ -24731,8 +24728,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_NIDORINA",
@@ -24905,8 +24902,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_NIDORINA",
@@ -25043,8 +25040,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_GRIMER"
         },
@@ -25178,8 +25175,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_FEAROW"
         },
@@ -25313,8 +25310,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": "SPECIES_GRIMER"
         },
@@ -27398,8 +27395,8 @@
                 "SPECIES_MINUN"
             ],
             "sinnoh": [
-                "SPECIES_SHINX",
-                "SPECIES_SHINX"
+                "SPECIES_KOEN_BA",
+                "SPECIES_KOEN_BA"
             ],
             "landSwarm": {
                 "HEARTGOLD": "SPECIES_CATERPIE",
